@@ -1,0 +1,19 @@
+$TTL 86400
+@   IN  SOA mail.company.test. admin.company.test. (
+        2026111701
+        3600
+        1800
+        604800
+        86400
+)
+
+@       IN  NS      mail.company.test.
+mail    IN  A       192.168.1.12
+@       IN  MX 10   mail.company.test.
+
+@       IN  TXT     "v=spf1 ip4:198.168.1.12 -all"
+mail._domainkey	IN	TXT	( "v=DKIM1; k=rsa; "
+	  "p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAk+4CW6/h0BGGTWdT/sPYbE20NgCBjPcjSZ4pBEbr7MVaQ4wdqJXBPnjiVsZf2R9IRLw1lMtiV3CIrOyYIyJM4JqnKIpmksguXkDVRGkdERNXEsSFfdBjmZdmiJG/27N/Sw9tCtgVgCFWlfwu4qBbLcW4x6NxnkyufrAfCqJ/rJHCI9yiZqjKl3IEb0CjUS+/r7WBkVnefXW7qD"
+	  "xjcNF4kHw/PA7tBkrTqsGF07f40A+JuDnCwWMEEl4tiYQK83zLno9El7HuZoY6ygAPMJNFGugieZkQe9ppKKVphZoYHe7D1cwONzMEKqjlPnYFgV7LlU+5bkhLOO9Eqlyl92B8vQIDAQAB" )  ; ----- DKIM key mail for company.test
+
+_dmarc  IN TXT "v=DMARC1; p=none; rua=mailto:postmaster@company.test"

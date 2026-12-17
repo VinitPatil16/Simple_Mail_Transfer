@@ -1,0 +1,25 @@
+
+# Private keys and certificates containing private keys
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Credentials and secrets
+.env
+.env.*
+*passwd*
+*secret*
+*credential*
+
+# Backups
+*.backup
+*.bak
+*~
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
