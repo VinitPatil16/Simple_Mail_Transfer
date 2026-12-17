@@ -337,28 +337,28 @@ The following screenshots demonstrate successful configuration and testing of th
 
 Successful email delivery from Postfix to Dovecot using LMTP.
 
-![LMTP Mail Delivery](screenshots/01-lmtp-delivery.png)
+![LMTP Mail Delivery](./screnshots/01-lmtp-delivery.png)
 
 ### 2. Spam Detection using SpamAssassin
 
 GTUBE test email detected as spam, with spam headers added during scanning.
 
-![Spam Detection](screenshots/02-spam-detection.png)
+![Spam Detection](./screnshots/02-spam-detection.png)
 
 ### 3. Automatic Spam Filtering using Sieve
 
 Dovecot Sieve automatically moves detected spam messages into Bob's Spam mailbox.
 
-![Sieve Spam Filtering](screenshots/03-sieve-filtering.png)
+![Sieve Spam Filtering](./screnshots/03-sieve-filtering.png)
 
 ### 4. TLS Certificate Verification
 
 Successful certificate-chain and hostname verification for the Dovecot IMAPS service.
 
-![TLS Certificate Verification](screenshots/04-tls-verification.png)
+![TLS Certificate Verification](./screnshots/04-tls-verification.png)
 
 ### 5. Secure Email Retrieval
 
 Successful secure email retrieval using IMAPS and POP3S.
 
-![Secure Email Retrieval](screenshots/05-secure-mail-retrieval.png)
+![Secure Email Retrieval](./screnshots/05-secure-mail-retrieval.png)
